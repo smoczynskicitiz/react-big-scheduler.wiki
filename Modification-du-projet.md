@@ -7,4 +7,4 @@ Info : https://hackernoon.com/publish-your-own-npm-package-946b19df577e
 - copier coller le dossier lib dans react-big-scheduler-smoczynski
 - toujours dans react-big-scheduler-smoczynski, mettre à jour la version dans package.json
 - toujours dans `npm publish`
-- dans citiz.webapp : mettre à jour la version dans package.json puis `npm install`
+- dans citiz.webapp : mettre à jour la version de react-big-scheduler-smoczynski dans package.json puis `npm install`
