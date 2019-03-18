@@ -2,7 +2,7 @@
 - supprimer le fichier package_lock.json
 - `npm install`
 
-Pour lancer la démo : 
+Pour lancer la démo / tester des modifications avant publication : 
 `npm run example`
 
 Pour build le projet après modification : 
